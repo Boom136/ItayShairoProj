@@ -24,11 +24,5 @@ public class CurrentOrder extends AppCompatActivity {
 
 
 
-
-
-
-
-
-
     }
 }
