@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884693708009",
+    "project_id": "itayshairoproj",
+    "storage_bucket": "itayshairoproj.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884693708009:android:bad3629923545a35bb9478",
+        "android_client_info": {
+          "package_name": "com.itay.itayshairoproj"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_hAt85k9BisqCnq6zL6A7s6PrKEfbmyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
