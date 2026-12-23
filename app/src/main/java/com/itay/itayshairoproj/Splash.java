@@ -42,7 +42,7 @@ public class Splash extends AppCompatActivity {
                 }
                 finish();
 
-                Intent intent = new Intent(Splash.this, SingUp.class);
+                Intent intent = new Intent(Splash.this, LogIn.class);
                 startActivity(intent);
             }
         };

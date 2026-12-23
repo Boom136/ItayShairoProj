@@ -13,17 +13,21 @@ public class User {
     private String ageGroup;
     private UserRole role;
 
+    private String password;
+
     // בנאי ריק (חובה עבור Firebase)
     public User() {
         this.role = UserRole.MEMBER;
     }
 
-    public User(String uid, String email, String fullName, String ageGroup, UserRole role) {
+
+    public User(String uid, String email, String fullName, String ageGroup, UserRole role, String password) {
         this.uid = uid;
         this.email = email;
         this.fullName = fullName;
         this.ageGroup = ageGroup;
         this.role = role;
+        this.password = password;
     }
 
     public String getUid() { return uid; }
@@ -41,6 +45,13 @@ public class User {
     public UserRole getRole() { return role; }
     public void setRole(UserRole role) { this.role = role; }
 
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
 
     @Override
     public String toString() {
@@ -50,6 +61,7 @@ public class User {
                 ", fullName='" + fullName + '\'' +
                 ", ageGroup='" + ageGroup + '\'' +
                 ", role=" + role +
+                ", password='" + password + '\'' +
                 '}';
     }
 }

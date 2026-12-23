@@ -5,6 +5,7 @@ public class EquipmentItem {
     private String name;
     private String category;
     private int availableQuantity;
+    private  String img;
 
     // בנאי ריק
     public EquipmentItem() {}
@@ -14,6 +15,14 @@ public class EquipmentItem {
         this.name = name;
         this.category = category;
         this.availableQuantity = availableQuantity;
+    }
+
+    public EquipmentItem(String itemId, String name, String category, int availableQuantity, String img) {
+        this.itemId = itemId;
+        this.name = name;
+        this.category = category;
+        this.availableQuantity = availableQuantity;
+        this.img = img;
     }
 
     public String getItemId() { return itemId; }
@@ -27,6 +36,15 @@ public class EquipmentItem {
 
     public int getAvailableQuantity() { return availableQuantity; }
     public void setAvailableQuantity(int availableQuantity) { this.availableQuantity = availableQuantity; }
+
+
+    public String getImg() {
+        return img;
+    }
+
+    public void setImg(String img) {
+        this.img = img;
+    }
 
     @Override
     public String toString() {
